@@ -107,7 +107,7 @@ toast.success("Message sent!");
 
 ## Contributors
 
-- [Pihul Lalotra](https://github.com/Pihul13)
-- [Rohan Kumar Mahato](https://github.com/RohanKrMahato)
+- [Aryan kumar](https://github.com/error-144)
+
 
 Happy coding! 🎉
